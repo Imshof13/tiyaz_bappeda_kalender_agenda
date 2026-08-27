@@ -6,14 +6,7 @@ git clone https://github.com/Imshof13/tiyaz_bappeda_kalender_agenda.git
 
 ### 2. Buat dan konfigurasi file .env
 cp .env.example .env
-
-#### Konfigurasi database 
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=nama_database
-DB_USERNAME=root
-DB_PASSWORD=
+lalu konfigurasi database nya
 
 ### 3. Generate app key
 php artisan key:generate
